@@ -49,5 +49,11 @@ You can open the project locally by double-clicking **index.html**, or check the
 ## 👨‍💻 Author
 **Hossam Elbanouby**  
 Frontend Developer  
-📧 Your Email:elbanoubyhossam@gmail.com
+
+📧 Email: elbanoubyhossam@gmail.com  
+🔗 GitHub: [HossamElbanouby](https://github.com/HossamElbanouby)  
+🔗 LinkedIn: [Hossam Elbanouby](https://www.linkedin.com/in/hossam-elbanouby)  
+🌍 Live Demo: [Coffee Shop Website](https://hossamelbanouby.github.io/coffee-shop-website/)
+
+
 
